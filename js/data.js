@@ -97,6 +97,7 @@ const SPECIES = [
     name: "Brown Pelican",
     scientific: "Pelecanus occidentalis",
     types: ["large-water-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/brown-pelican-1.jpg",
@@ -163,6 +164,7 @@ const SPECIES = [
     name: "Common Ostrich",
     scientific: "Struthio camelus",
     types: ["gamebirds-ground-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/common-ostrich-1.jpg",
@@ -181,6 +183,7 @@ const SPECIES = [
     name: "Egyptian Goose",
     scientific: "Alopochen aegyptiaca",
     types: ["waterfowl"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/egyptian-goose-1.jpg",
@@ -215,6 +218,7 @@ const SPECIES = [
     name: "Helmeted Guineafowl",
     scientific: "Numida meleagris",
     types: ["gamebirds-ground-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/helmeted-guineafowl-1.jpg",
@@ -233,6 +237,7 @@ const SPECIES = [
     name: "Swainson's Spurfowl",
     scientific: "Pternistis swainsonii",
     types: ["gamebirds-ground-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/swainsons-spurfowl-1.jpg",
@@ -251,6 +256,7 @@ const SPECIES = [
     name: "Kori Bustard",
     scientific: "Ardeotis kori",
     types: ["gamebirds-ground-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/kori-bustard-1.jpg",
@@ -269,6 +275,7 @@ const SPECIES = [
     name: "Blacksmith Lapwing",
     scientific: "Vanellus armatus",
     types: ["shorebirds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/blacksmith-lapwing-1.jpg",
@@ -287,6 +294,7 @@ const SPECIES = [
     name: "Saddle-billed Stork",
     scientific: "Ephippiorhynchus senegalensis",
     types: ["large-water-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/saddle-billed-stork-1.jpg",
@@ -305,6 +313,7 @@ const SPECIES = [
     name: "African Fish-Eagle",
     scientific: "Icthyophaga vocifer",
     types: ["birds-of-prey"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/african-fish-eagle-1.jpg",
@@ -339,6 +348,7 @@ const SPECIES = [
     name: "Giant Kingfisher",
     scientific: "Megaceryle maxima",
     types: ["kingfishers"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/giant-kingfisher-1.jpg",
@@ -373,6 +383,7 @@ const SPECIES = [
     name: "Burchell's Starling",
     scientific: "Lamprotornis australis",
     types: ["thrushes-mockingbirds-starlings"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/burchells-starling-1.jpg",
@@ -391,6 +402,7 @@ const SPECIES = [
     name: "Fiery-necked Nightjar",
     scientific: "Caprimulgus pectoralis",
     types: ["nightjars-swifts-swallows"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/fiery-necked-nightjar-1.jpg",
@@ -409,6 +421,7 @@ const SPECIES = [
     name: "Western Cattle-Egret",
     scientific: "Ardea ibis",
     types: ["large-water-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/western-cattle-egret-1.jpg",
@@ -451,6 +464,7 @@ const SPECIES = [
     name: "Common Loon",
     scientific: "Gavia immer",
     types: ["loons-grebes-cormorants"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/no-photo-yet.jpg",
@@ -469,6 +483,7 @@ const SPECIES = [
     name: "Bald Eagle",
     scientific: "Haliaeetus leucocephalus",
     types: ["birds-of-prey"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/bald-eagle-1.jpg",
@@ -535,6 +550,7 @@ const SPECIES = [
     name: "Red-headed Woodpecker",
     scientific: "Melanerpes erythrocephalus",
     types: ["woodpeckers"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/red-headed-woodpecker-1.jpg",
@@ -577,6 +593,7 @@ const SPECIES = [
     name: "Downy Woodpecker",
     scientific: "Dryobates pubescens",
     types: ["woodpeckers"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/downy-woodpecker-1.jpg",
@@ -611,6 +628,7 @@ const SPECIES = [
     name: "Red-bellied Woodpecker",
     scientific: "Melanerpes carolinus",
     types: ["woodpeckers"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/red-bellied-woodpecker-1.jpg",
@@ -645,6 +663,7 @@ const SPECIES = [
     name: "Ruby-throated Hummingbird",
     scientific: "Archilochus colubris",
     types: ["hummingbirds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/ruby-throated-hummingbird-1.jpg",
@@ -711,6 +730,7 @@ const SPECIES = [
     name: "Great Blue Heron",
     scientific: "Ardea herodias",
     types: ["large-water-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/great-blue-heron-1.jpg",
@@ -777,6 +797,7 @@ const SPECIES = [
     name: "Turkey Vulture",
     scientific: "Cathartes aura",
     types: ["birds-of-prey"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/turkey-vulture-1.jpg",
@@ -819,6 +840,7 @@ const SPECIES = [
     name: "Blue Jay",
     scientific: "Cyanocitta cristata",
     types: ["jays-crows-magpies"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/blue-jay-1.jpg",
@@ -845,6 +867,7 @@ const SPECIES = [
     name: "Chipping Sparrow",
     scientific: "Spizella passerina",
     types: ["sparrows-finches-buntings"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/chipping-sparrow-1.jpg",
@@ -871,6 +894,7 @@ const SPECIES = [
     name: "Killdeer",
     scientific: "Charadrius vociferus",
     types: ["shorebirds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/killdeer-1.jpg",
@@ -937,6 +961,7 @@ const SPECIES = [
     name: "Red-winged Blackbird",
     scientific: "Agelaius phoeniceus",
     types: ["blackbirds-orioles"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/red-winged-blackbird-1.jpg",
@@ -979,6 +1004,7 @@ const SPECIES = [
     name: "American Coot",
     scientific: "Fulica americana",
     types: ["waterfowl"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/american-coot-1.jpg",
@@ -1021,6 +1047,7 @@ const SPECIES = [
     name: "American Crow",
     scientific: "Corvus brachyrhynchos",
     types: ["jays-crows-magpies"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/american-crow-1.jpg",
@@ -1047,6 +1074,7 @@ const SPECIES = [
     name: "White-breasted Nuthatch",
     scientific: "Sitta carolinensis",
     types: ["chickadees-nuthatches-wrens"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/white-breasted-nuthatch-1.jpg",
@@ -1073,6 +1101,7 @@ const SPECIES = [
     name: "Northern Flicker",
     scientific: "Colaptes auratus",
     types: ["woodpeckers"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/northern-flicker-1.jpg",
@@ -1139,6 +1168,7 @@ const SPECIES = [
     name: "Gadwall",
     scientific: "Mareca strepera",
     types: ["waterfowl"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/no-photo-yet.jpg",
@@ -1157,6 +1187,7 @@ const SPECIES = [
     name: "Ring-necked Duck",
     scientific: "Aythya collaris",
     types: ["waterfowl"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/ring-necked-duck-1.jpg",
@@ -1191,6 +1222,7 @@ const SPECIES = [
     name: "Common Goldeneye",
     scientific: "Bucephala clangula",
     types: ["waterfowl"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/no-photo-yet.jpg",
@@ -1209,6 +1241,7 @@ const SPECIES = [
     name: "Hooded Merganser",
     scientific: "Lophodytes cucullatus",
     types: ["waterfowl"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/no-photo-yet.jpg",
@@ -1227,6 +1260,7 @@ const SPECIES = [
     name: "Eastern Bluebird",
     scientific: "Sialia sialis",
     types: ["thrushes-mockingbirds-starlings"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/eastern-bluebird-1.jpg",
@@ -1253,6 +1287,7 @@ const SPECIES = [
     name: "Hairy Woodpecker",
     scientific: "Leuconotopicus villosus",
     types: ["woodpeckers"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/hairy-woodpecker-1.jpg",
@@ -1271,6 +1306,7 @@ const SPECIES = [
     name: "Black-capped Chickadee",
     scientific: "Poecile atricapillus",
     types: ["chickadees-nuthatches-wrens"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/black-capped-chickadee-1.jpg",
@@ -1289,6 +1325,7 @@ const SPECIES = [
     name: "Carolina Wren",
     scientific: "Thryothorus ludovicianus",
     types: ["chickadees-nuthatches-wrens"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/no-photo-yet.jpg",
@@ -1307,6 +1344,7 @@ const SPECIES = [
     name: "Dark-eyed Junco",
     scientific: "Junco hyemalis",
     types: ["sparrows-finches-buntings"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/dark-eyed-junco-1.jpg",
@@ -1325,6 +1363,7 @@ const SPECIES = [
     name: "Brown-headed Cowbird",
     scientific: "Molothrus ater",
     types: ["blackbirds-orioles"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/no-photo-yet.jpg",
@@ -1343,6 +1382,7 @@ const SPECIES = [
     name: "Northern Mockingbird",
     scientific: "Mimus polyglottos",
     types: ["thrushes-mockingbirds-starlings"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/northern-mockingbird-1.jpg",
@@ -1369,6 +1409,7 @@ const SPECIES = [
     name: "Red-tailed Hawk",
     scientific: "Buteo jamaicensis",
     types: ["birds-of-prey"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/red-tailed-hawk-1.jpg",
@@ -1403,6 +1444,7 @@ const SPECIES = [
     name: "Mallard",
     scientific: "Anas platyrhynchos",
     types: ["waterfowl"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/mallard-1.jpg",
@@ -1437,6 +1479,7 @@ const SPECIES = [
     name: "Double-crested Cormorant",
     scientific: "Nannopterum auritum",
     types: ["large-water-birds"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/double-crested-cormorant-1.jpg",
@@ -1487,6 +1530,7 @@ const SPECIES = [
     name: "American Kestrel",
     scientific: "Falco sparverius",
     types: ["birds-of-prey"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/american-kestrel-1.jpg",
@@ -1521,6 +1565,7 @@ const SPECIES = [
     name: "American White Pelican",
     scientific: "Pelecanus erythrorhynchos",
     types: ["large-water-birds"],
+    coverIndex: 7,
     photos: [
       {
         src: "images/birds/american-white-pelican-1.jpg",
@@ -1595,6 +1640,7 @@ const SPECIES = [
     name: "Brown Thrasher",
     scientific: "Toxostoma rufum",
     types: ["thrushes-mockingbirds-starlings"],
+    coverIndex: 0,
     photos: [
       {
         src: "images/birds/brown-thrasher-1.jpg",
