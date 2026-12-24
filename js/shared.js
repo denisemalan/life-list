@@ -81,7 +81,8 @@ function speciesMatchesFilters(species, activeFilters) {
 }
 
 function createCoverCard(species) {
-  const cover = species.photos[0];
+  // coverIndex comes from the CSV's "cover" column (0 = first photo)
+  const cover = species.photos[species.coverIndex || 0] || species.photos[0];
   const a = document.createElement("a");
   a.className = "specimen cover-card";
   a.href = `species.html?slug=${encodeURIComponent(species.slug)}`;
