@@ -15,7 +15,7 @@ alone and is still edited by hand.
 
 CSV columns (one row per PHOTO; rows sharing a slug are one species):
     required:  slug, kind, number, name, types, locationTag
-    optional:  scientific, src, alt, date, location, notes
+    optional:  scientific, src, alt, date, location, notes, cover
 
     - types      one or more type ids separated by ";"  (e.g. large-water-birds)
     - kind       "birds" (or "bird" — a plural "s" is added if needed)
@@ -23,7 +23,10 @@ CSV columns (one row per PHOTO; rows sharing a slug are one species):
     - date       2024-05-12, 5/12/2024 or 5/12/24
     - src        leave blank to use images/<kind>/no-photo-yet.jpg
     - alt        leave blank and one is generated from the name + location
-    - The first row of each species is its cover photo.
+    - cover      put an x on the ONE photo you want as the species' cover
+                 (the thumbnail on the homepage and "see all" page). Leave the
+                 column blank to use the species' first photo. Photo order on the
+                 species page is not affected.
 
 Problems that would break the site (unknown tag, bad date, a species whose
 rows disagree with each other...) stop the script with a list of what to fix.
@@ -46,6 +49,9 @@ BEGIN = "// BEGIN GENERATED SPECIES"
 END = "// END GENERATED SPECIES"
 REQUIRED_COLUMNS = ["slug", "kind", "number", "name", "types", "locationTag"]
 SPECIES_LEVEL_FIELDS = ("kind", "number", "name", "scientific", "types")
+OPTIONAL_COLUMNS = ["scientific", "src", "alt", "date", "location", "notes", "cover"]
+COVER_YES = {"x", "yes", "y", "true", "1"}
+COVER_NO = {"", "n", "no", "false", "0"}
 DATE_FORMATS = ("%Y-%m-%d", "%m/%d/%Y", "%m/%d/%y")
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
@@ -117,6 +123,9 @@ def load_species(csv_path, kinds, tags):
         missing = [c for c in REQUIRED_COLUMNS if c not in reader.fieldnames]
         if missing:
             sys.exit(f"ERROR: the CSV is missing required column(s): {', '.join(missing)}")
+        for col in reader.fieldnames:
+            if col and col not in REQUIRED_COLUMNS + OPTIONAL_COLUMNS:
+                warn(f'column "{col}" in the CSV is not used by build_data.py, so it is ignored (check the spelling)')
 
         for line_no, raw in enumerate(reader, start=2):
             row = {k: clean(v) for k, v in raw.items() if k}
@@ -157,7 +166,7 @@ def load_species(csv_path, kinds, tags):
                 "scientific": row.get("scientific", ""),
                 "types": types,
             }
-            entry = species.setdefault(slug, {"fields": fields, "photos": [], "row": line_no})
+            entry = species.setdefault(slug, {"fields": fields, "photos": [], "row": line_no, "cover": None, "cover_row": None})
             for k in SPECIES_LEVEL_FIELDS:
                 if fields[k] != entry["fields"][k]:
                     err(f'"{k}" is {fields[k]!r} here but {entry["fields"][k]!r} on row {entry["row"]} - rows of one species must match')
@@ -178,12 +187,21 @@ def load_species(csv_path, kinds, tags):
                 "locationTag": row["locationTag"], "notes": row.get("notes", ""),
             })
 
-    seen = {}
+            cover_value = row.get("cover", "").lower()
+            if cover_value in COVER_YES:
+                if entry["cover"] is not None:
+                    err(f"more than one photo is marked as the cover (also row {entry['cover_row']}) - mark only one")
+                else:
+                    entry["cover"], entry["cover_row"] = len(entry["photos"]) - 1, line_no
+            elif cover_value not in COVER_NO:
+                err(f'unrecognised cover value "{row["cover"]}" - put an x to mark the cover photo, or leave it blank')
+
+    seen = {}  # numbering restarts for each kind (birds 001, mammals 001...)
     for slug, e in species.items():
-        n = e["fields"]["number"]
-        if n in seen:
-            errors.append(f'number {n} is used by both "{seen[n]}" and "{slug}"')
-        seen[n] = slug
+        key = (e["fields"]["kind"], e["fields"]["number"])
+        if key in seen:
+            errors.append(f'number {key[1]} is used by both "{seen[key]}" and "{slug}" (both are {key[0]})')
+        seen[key] = slug
     return species, errors
 
 
@@ -206,6 +224,7 @@ def render_js(species, csv_name):
             f"    name: {js(f['name'])},",
             f"    scientific: {js(f['scientific'])},",
             f"    types: {js(f['types'])},",
+            f"    coverIndex: {e['cover'] or 0},",
             "    photos: [",
         ]
         for p in e["photos"]:
