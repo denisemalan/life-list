@@ -84,6 +84,7 @@ const FILTERS = {
       { id: "warblers", label: "Warblers & kin" },
       { id: "sparrows-finches-buntings", label: "Sparrows, finches & buntings" },
       { id: "blackbirds-orioles", label: "Blackbirds & orioles" },
+      { id: "other-birds", label: "Other birds" },
     ],
   },
   insects: {
