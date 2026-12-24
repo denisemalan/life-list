@@ -1847,11 +1847,11 @@ const SPECIES = [
   },
   {
     slug: "monarch-butterfly",
-    kind: "insects",
+    kind: "other",
     number: "001",
     name: "Monarch Butterfly",
     scientific: "Danaus plexippus",
-    types: ["butterflies"],
+    types: ["insects"],
     coverIndex: 0,
     photos: [
       {
@@ -1907,7 +1907,7 @@ const SPECIES = [
   {
     slug: "striped-skunk",
     kind: "other",
-    number: "001",
+    number: "002",
     name: "Striped Skunk",
     scientific: "Mephitis mephitis",
     types: ["mammals"],
