@@ -132,25 +132,35 @@ body {
   text-transform: uppercase;
 }
 
-.section__head-right {
-  display: flex;
-  align-items: baseline;
-  gap: 18px;
-  flex-wrap: wrap;
+.section__cta {
+  text-align: center;
+  margin-top: 36px;
 }
 
-.see-all-link {
+.see-all-button {
+  display: inline-block;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 0.05em;
+  text-transform: uppercase;
   text-decoration: none;
-  color: var(--accent-deep);
-  border-bottom: 1px solid transparent;
-  white-space: nowrap;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: 3px;
+  padding: 11px 22px;
+  transition: transform 0.12s ease, background 0.12s ease, color 0.12s ease;
 }
 
-.see-all-link:hover {
-  border-bottom-color: var(--accent-deep);
+.see-all-button:hover {
+  background: var(--accent);
+  border-color: var(--accent-deep);
+  color: var(--card);
+  transform: rotate(-1deg);
+}
+
+.see-all-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 /* ==========================================================================
