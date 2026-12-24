@@ -8,10 +8,10 @@ so it runs directly on GitHub Pages — no build step, no framework.
 ```
 life-list-site/
 ├── index.html         homepage — one section per kind (Birds, later Mammals...),
-│                       capped to 8 species each, with filters
+│                       a random 8 species each + a "See and filter all" button
 ├── species.html        a species' detail page — all its photos + lightbox
 ├── all.html             "see all" page for one kind — every species, filterable,
-│                       no cap (linked from the homepage's "See all Birds →")
+│                       no cap (linked from the homepage's "See and filter all birds" button — the filters live here)
 ├── css/style.css       all styling
 ├── js/data.js          ← YOU EDIT THIS to add species, photos, and tags
 ├── js/shared.js        filter-bar + cover-card builders shared by home/all pages
@@ -134,6 +134,10 @@ photos. Every push to `main` runs `.github/workflows/deploy.yml`, which:
    from the CSV (stopping with a readable error if the CSV has a problem),
 2. commits the regenerated `js/data.js` if it changed, and
 3. publishes the site to GitHub Pages.
+
+The optional `cover` column picks each species' thumbnail: put an `x` on one
+photo per species (blank = its first photo). Photo order on the species page
+isn't affected.
 
 Don't hand-edit the block between `// BEGIN GENERATED SPECIES` and
 `// END GENERATED SPECIES` in `js/data.js` — it's overwritten. `KINDS`,
