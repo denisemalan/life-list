@@ -88,23 +88,6 @@ const FILTERS = {
       { id: "other-birds", label: "Other birds" },
     ],
   },
-  insects: {
-    typeLabel: "Insect Type",
-    location: [
-      { id: "united-states", label: "United States" },
-      { id: "europe", label: "Europe" },
-      { id: "asia", label: "Asia" },
-      { id: "africa", label: "Africa" },
-    ],
-    type: [
-      { id: "butterflies", label: "Butterflies & moths" },
-      { id: "bees", label: "Bees & wasps" },
-      { id: "dragonflies", label: "Dragonflies" },
-      { id: "ants", label: "Ants" },
-      { id: "beetles", label: "Beetles" },
-      { id: "spiders", label: "Spiders" },
-    ],
-  },
     other: {
     typeLabel: "Wildlife Type",
     location: [
@@ -119,6 +102,7 @@ const FILTERS = {
       { id: "reptiles", label: "Reptiles" },
       { id: "amphibians", label: "Ambphibians" },
       { id: "fish", label: "Fish & other waterlife" },
+      { id: "insects", label: "Insects" },
     ],
   },
 };
