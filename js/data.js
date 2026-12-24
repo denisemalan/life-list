@@ -47,7 +47,9 @@
 
 const KINDS = [
   { id: "birds", label: "Birds" },
+  { id: "insects", label: "Insects" },  
   // { id: "mammals", label: "Mammals" },  // uncomment (and fill in FILTERS + SPECIES) when ready
+
 ];
 
 // How many species cards show on the homepage per kind, before the rest are hidden.
@@ -82,6 +84,23 @@ const FILTERS = {
       { id: "warblers", label: "Warblers & kin" },
       { id: "sparrows-finches-buntings", label: "Sparrows, finches & buntings" },
       { id: "blackbirds-orioles", label: "Blackbirds & orioles" },
+    ],
+  },
+  insects: {
+    typeLabel: "Insect Type",
+    location: [
+      { id: "united-states", label: "United States" },
+      { id: "europe", label: "Europe" },
+      { id: "asia", label: "Asia" },
+      { id: "africa", label: "Africa" },
+    ],
+    type: [
+      { id: "butterflies", label: "Butterflies & moths" },
+      { id: "bees", label: "Bees & wasps" },
+      { id: "dragonflies", label: "Dragonflies" },
+      { id: "ants", label: "Ants" },
+      { id: "beetles", label: "Beetles" },
+      { id: "spiders", label: "Spiders" },
     ],
   },
 };
