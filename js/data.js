@@ -47,7 +47,8 @@
 
 const KINDS = [
   { id: "birds", label: "Birds" },
-  { id: "insects", label: "Insects" },  
+  { id: "insects", label: "Insects" }, 
+  { id: "other", label: "Other wildlife" }, 
   // { id: "mammals", label: "Mammals" },  // uncomment (and fill in FILTERS + SPECIES) when ready
 
 ];
@@ -102,6 +103,22 @@ const FILTERS = {
       { id: "ants", label: "Ants" },
       { id: "beetles", label: "Beetles" },
       { id: "spiders", label: "Spiders" },
+    ],
+  },
+    other: {
+    typeLabel: "Wildlife Type",
+    location: [
+      { id: "united-states", label: "United States" },
+      { id: "europe", label: "Europe" },
+      { id: "asia", label: "Asia" },
+      { id: "africa", label: "Africa" },
+    ],
+    type: [
+      { id: "crustaceans", label: "Crustaceans & mollusks" },
+      { id: "mammals", label: "Mammals" },
+      { id: "reptiles", label: "Reptiles" },
+      { id: "amphibians", label: "Ambphibians" },
+      { id: "fish", label: "Fish & other waterlife" },
     ],
   },
 };
