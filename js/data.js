@@ -1920,6 +1920,41 @@ const SPECIES = [
       },
     ],
   },
+  {
+    slug: "striped-skunk",
+    kind: "other",
+    number: "001",
+    name: "Striped Skunk",
+    scientific: "Mephitis mephitis",
+    types: ["mammals"],
+    coverIndex: 0,
+    photos: [
+      {
+        src: "images/other/striped-skunk-1.jpg",
+        alt: "Striped Skunk photographed in Crawford County, Kansas",
+        date: "2025-05-11",
+        location: "Crawford County, Kansas",
+        locationTag: "united-states",
+        notes: "A striped skunk mother carries a baby from one den to another.",
+      },
+      {
+        src: "images/other/striped-skunk-2.jpg",
+        alt: "Striped Skunk photographed in Crawford County, Kansas",
+        date: "2025-05-11",
+        location: "Crawford County, Kansas",
+        locationTag: "united-states",
+        notes: "I watched this mother skunk carry several babies from one den to another. Once I knew her path, I lay down and stayed still in the grass directly in front of her (at a good distance). Luckily and she didn't seem to mind me.",
+      },
+      {
+        src: "images/other/striped-skunk-3.jpg",
+        alt: "Striped Skunk photographed in Crawford County, Kansas",
+        date: "2025-05-11",
+        location: "Crawford County, Kansas",
+        locationTag: "united-states",
+        notes: "A striped skunk mother carries a baby from one den to another.",
+      },
+    ],
+  },
 ];
    // END GENERATED SPECIES
 
