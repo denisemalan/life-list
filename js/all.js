@@ -18,7 +18,9 @@
     return;
   }
 
-  const kindSpecies = getSpeciesByKind(kind.id);
+  // Newest first: species are listed in the order they appear in the CSV, so
+  // reversing puts the most recently added rows at the top.
+  const kindSpecies = getSpeciesByKind(kind.id).slice().reverse();
   const activeFilters = { location: new Set(), type: new Set() };
 
   document.title = `All ${kind.label} — Life List`;
