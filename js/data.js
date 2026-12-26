@@ -2707,7 +2707,7 @@ const SPECIES = [
     coverIndex: 0,
     photos: [
       {
-        src: "images/birds/white-eyed-vireo-1.jpg",
+        src: "images/birds/american-goldfinch-1.jpg",
         alt: "American Goldfinch photographed in Benton County, Missouri",
         date: "2021-08-05",
         location: "Benton County, Missouri",
