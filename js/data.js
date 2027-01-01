@@ -488,12 +488,12 @@ const SPECIES = [
     coverIndex: 0,
     photos: [
       {
-        src: "images/birds/no-photo-yet.jpg",
-        alt: "Common Loon photographed in Vilas County, Wisconsin",
-        date: "2018-07-25",
-        location: "Vilas County, Wisconsin",
+        src: "images/birds/common-loon-1.jpg",
+        alt: "Common Loon photographed in Humboldt County, California",
+        date: "2026-10-24",
+        location: "Humboldt County, California",
         locationTag: "united-states",
-        notes: "",
+        notes: "In the Pacific Ocean off the jetties at Humboldt Bay State Park.",
       },
     ],
   },
