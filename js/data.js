@@ -3592,7 +3592,7 @@ const SPECIES = [
     coverIndex: 0,
     photos: [
       {
-        src: "images/birds/semipalmated-sandpiper-1.jpg",
+        src: "images/birds/no-photo-yet.jpg",
         alt: "Semipalmated Sandpiper photographed in Beaufort County, South Carolina",
         date: "2022-11-04",
         location: "Beaufort County, South Carolina",
