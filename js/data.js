@@ -4138,7 +4138,7 @@ const SPECIES = [
     number: "013",
     name: "American Toad",
     scientific: "Anaxyrus americanus",
-    types: ["reptiles"],
+    types: ["amphibians"],
     coverIndex: 0,
     photos: [
       {
