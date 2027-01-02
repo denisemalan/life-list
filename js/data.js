@@ -97,7 +97,6 @@ const FILTERS = {
       { id: "africa", label: "Africa" },
     ],
     type: [
-      { id: "crustaceans", label: "Crustaceans & mollusks" },
       { id: "mammals", label: "Mammals" },
       { id: "reptiles", label: "Reptiles" },
       { id: "amphibians", label: "Ambphibians" },
