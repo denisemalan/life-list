@@ -2479,7 +2479,7 @@ const SPECIES = [
     name: "Orchard Oriole",
     scientific: "Icterus spurius",
     types: ["blackbirds-orioles"],
-    coverIndex: 0,
+    coverIndex: 4,
     photos: [
       {
         src: "images/birds/orchard-oriole-1.jpg",
